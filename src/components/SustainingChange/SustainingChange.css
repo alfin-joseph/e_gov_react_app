@@ -1,0 +1,33 @@
+/* Sustaining Change */
+.sustaining-change {
+  padding: 7rem 0;
+  text-align: center;
+}
+.sustaining-change h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+.sustaining-change p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto 3rem auto;
+  color: var(--text-dark);
+}
+
+/* Quote Cards */
+.quote-card {
+  border-radius: 12px !important;
+  background: var(--bg-sky) !important;
+  transition: transform 0.3s;
+  min-height: 160px;
+}
+.quote-card:hover {
+  transform: translateY(-3px);
+}
+.testimonial-img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border: 3px solid white;
+}

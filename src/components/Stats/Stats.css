@@ -1,0 +1,31 @@
+/* Stats Section */
+.stats-section {
+  position: relative;
+  background: url('/src/assets/stats_bg.png') center/cover;
+  padding: 8rem 0 12rem;
+  min-height: 600px;
+  text-align: center;
+  color: white;
+}
+.stats-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(11, 34, 82, 0.85);
+}
+.stats-content {
+  position: relative;
+  z-index: 1;
+}
+.stats-content h2 {
+  color: white;
+  font-size: 5rem;
+  letter-spacing: -2px;
+  margin-bottom: 2rem;
+}
+.stats-subtext {
+  font-size: 1.5rem;
+  font-weight: 600;
+}

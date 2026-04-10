@@ -1,0 +1,128 @@
+/* Platform Section */
+.platform-section {
+  position: relative;
+  background-color: var(--primary-blue);
+  color: white;
+  min-height: 480px;
+  overflow: visible;
+}
+
+/* Overlay */
+.platform-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--primary-blue);
+  z-index: 1;
+}
+
+/* Flex layout: text left, image right */
+.platform-layout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  position: relative;
+  overflow: visible;
+}
+
+/* Content */
+.platform-content {
+  max-width: 520px;
+  padding: 5rem 0;
+  flex-shrink: 0;
+}
+
+.digit-brand {
+  color: var(--orange);
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+}
+
+.platform-section h2 {
+  color: white;
+  font-size: 2.8rem;
+  margin: 1.5rem 0;
+  line-height: 1.2;
+}
+
+.platform-description {
+  max-width: 450px;
+}
+
+/* Image wrapper — right side, overlaps above section */
+.platform-image-wrapper {
+  position: absolute;
+  right: 0;
+  top: -80px;
+  /* overlap above section */
+  width: 55%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  z-index: 2;
+}
+
+.platform-image {
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  border-radius: 12px;
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.35));
+  object-fit: contain;
+  -webkit-mask-image: linear-gradient(to bottom, #000 60%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 60%, transparent 100%);
+}
+
+/* Button */
+.btn-white {
+  background: white;
+  color: var(--primary-blue);
+  border-radius: 50px;
+  padding: 12px 35px;
+  font-weight: bold;
+  border: none;
+  transition: all 0.3s;
+}
+
+.btn-white:hover {
+  background: var(--bg-sky);
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .platform-layout {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .platform-image-wrapper {
+    margin-top: 0;
+    justify-content: center;
+    width: 100%;
+    order: -1;
+    /* image on top for mobile */
+  }
+
+  .platform-image {
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .platform-section {
+    min-height: auto;
+  }
+
+  .platform-content {
+    padding: 3.5rem 0;
+  }
+
+  .platform-section h2 {
+    font-size: 2rem;
+  }
+}

@@ -1,0 +1,78 @@
+/* Footer */
+footer {
+  background-color: var(--bg-sky);
+  padding-top: 4rem;
+}
+.footer-logo {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin-bottom: 1rem;
+}
+.footer-links a {
+  color: var(--primary-blue);
+  text-decoration: none;
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.footer-links a:hover {
+  color: var(--cyber-blue);
+}
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 1px solid var(--primary-blue);
+  color: var(--primary-blue);
+  margin-right: 10px;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+.social-icons a:hover {
+  background-color: var(--primary-blue);
+  color: white;
+}
+
+/* Subscribe Form */
+.subscribe-form .form-control {
+  border-radius: 50px;
+  padding: 12px 20px;
+  border: 1px solid #ccc;
+}
+.subscribe-form .btn {
+  background: var(--orange);
+  color: white;
+  border-radius: 50px;
+  padding: 10px 20px;
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  border: none;
+  transition: background 0.2s;
+}
+.subscribe-form .btn:hover {
+  background: #e06010;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  background-color: var(--primary-blue);
+  color: white;
+  padding: 1.5rem 0;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+}
+.footer-bottom a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: opacity 0.2s;
+}
+.footer-bottom a:hover {
+  opacity: 0.8;
+}

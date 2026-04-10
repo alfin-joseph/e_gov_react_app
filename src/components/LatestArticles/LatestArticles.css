@@ -1,0 +1,293 @@
+/* =============================================
+   Latest at eGov — Enhanced Section Styles
+   ============================================= */
+
+.latest-section {
+  padding: 5rem 0 4rem;
+  background: linear-gradient(180deg, var(--light-bg) 0%, white 100%);
+}
+
+/* --- Section Header --- */
+.latest-header {
+  margin-bottom: 2rem;
+}
+.latest-header h3 {
+  font-size: 2.5rem;
+}
+.latest-subtitle {
+  font-size: 1.05rem;
+  max-width: 520px;
+}
+
+/* --- Search Bar --- */
+.search-bar-wrapper {
+  margin-bottom: 1.5rem;
+}
+.search-bar {
+  position: relative;
+  max-width: 480px;
+  display: flex;
+  align-items: center;
+}
+.search-icon {
+  position: absolute;
+  left: 18px;
+  color: var(--text-muted);
+  font-size: 1rem;
+  pointer-events: none;
+  z-index: 1;
+}
+.search-input {
+  width: 100%;
+  padding: 14px 48px 14px 48px;
+  border: 2px solid #e2e8f0;
+  border-radius: 50px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  background: white;
+  outline: none;
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+.search-input::placeholder {
+  color: #94a3b8;
+}
+.search-input:focus {
+  border-color: var(--cyber-blue);
+  box-shadow: 0 0 0 4px rgba(0, 124, 255, 0.1);
+}
+.search-clear {
+  position: absolute;
+  right: 14px;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 50%;
+  transition: background 0.2s, color 0.2s;
+}
+.search-clear:hover {
+  background: #f1f5f9;
+  color: var(--text-dark);
+}
+
+/* --- Category Filter Pills --- */
+.filter-pills {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  margin-bottom: 2rem;
+  scrollbar-width: thin;
+}
+.filter-pills::-webkit-scrollbar {
+  height: 4px;
+}
+.filter-pills::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+.filter-pill {
+  white-space: nowrap;
+  border: 1.5px solid var(--primary-blue);
+  border-radius: 50px;
+  padding: 9px 22px;
+  color: var(--primary-blue);
+  background: white;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+.filter-pill:hover {
+  background: var(--bg-sky);
+  border-color: var(--cyber-blue);
+  color: var(--cyber-blue);
+}
+.filter-pill.active {
+  background: var(--highlight-cyan);
+  color: white;
+  border-color: var(--highlight-cyan);
+  box-shadow: 0 4px 14px rgba(5, 193, 187, 0.3);
+}
+
+/* --- Results Count --- */
+.results-count {
+  padding: 0 2px;
+}
+
+/* --- Product Cards --- */
+.product-card {
+  border: none !important;
+  border-radius: var(--border-radius) !important;
+  overflow: hidden;
+  background: white;
+  height: 100%;
+  box-shadow: 0 2px 12px rgba(11, 34, 82, 0.06);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  cursor: pointer;
+}
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 40px rgba(11, 34, 82, 0.12);
+}
+
+/* Card Image */
+.product-card-img-wrapper {
+  position: relative;
+  height: 210px;
+  overflow: hidden;
+  background: var(--bg-sky);
+}
+.product-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.product-card:hover .product-card-img {
+  transform: scale(1.06);
+}
+
+/* Price Badge */
+.product-price-badge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: rgba(11, 34, 82, 0.85);
+  backdrop-filter: blur(6px);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 5px 14px;
+  border-radius: 50px;
+  letter-spacing: 0.3px;
+}
+
+/* Card Body */
+.product-tag {
+  display: inline-block;
+  color: var(--highlight-cyan);
+  font-weight: 700;
+  font-size: 0.8rem;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.product-card-title {
+  font-size: 1.05rem;
+  line-height: 1.35;
+  color: var(--primary-blue);
+  margin-bottom: 0.5rem;
+}
+.product-card-desc {
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+/* --- Loading Skeleton --- */
+.skeleton-card {
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 2px 12px rgba(11, 34, 82, 0.06);
+}
+.skeleton-img {
+  height: 210px;
+  background: #e8edf4;
+}
+.skeleton-body {
+  padding: 1.5rem;
+}
+.skeleton-tag {
+  width: 80px;
+  height: 12px;
+  border-radius: 6px;
+  background: #e8edf4;
+  margin-bottom: 12px;
+}
+.skeleton-title {
+  width: 90%;
+  height: 18px;
+  border-radius: 6px;
+  background: #e8edf4;
+  margin-bottom: 10px;
+}
+.skeleton-text {
+  width: 70%;
+  height: 14px;
+  border-radius: 6px;
+  background: #e8edf4;
+}
+
+/* Shimmer Animation */
+.shimmer {
+  position: relative;
+  overflow: hidden;
+}
+.shimmer::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 150%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.5) 50%,
+    transparent 100%
+  );
+  animation: shimmer 1.8s infinite;
+}
+@keyframes shimmer {
+  0% { left: -150%; }
+  100% { left: 150%; }
+}
+
+/* --- Empty / No Results State --- */
+.empty-state {
+  text-align: center;
+  padding: 5rem 2rem;
+  color: var(--text-muted);
+}
+.empty-state i {
+  font-size: 3.5rem;
+  color: #cbd5e1;
+  margin-bottom: 1.2rem;
+  display: block;
+}
+.empty-state h5 {
+  color: var(--primary-blue);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+.empty-state p {
+  max-width: 380px;
+  margin: 0 auto;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* --- Responsive Tweaks --- */
+@media (max-width: 768px) {
+  .latest-section {
+    padding: 3.5rem 0 3rem;
+  }
+  .latest-header h3 {
+    font-size: 1.6rem;
+  }
+  .search-bar {
+    max-width: 100%;
+  }
+  .filter-pills {
+    margin-bottom: 1.5rem;
+  }
+  .product-card-img-wrapper {
+    height: 180px;
+  }
+}

@@ -1,0 +1,72 @@
+/* =============================================
+   eGov Foundation – Global Design Tokens & Styles
+   ============================================= */
+
+:root {
+  --primary-blue: #0B2252;
+  --cyber-blue: #007CFF;
+  --highlight-cyan: #05C1BB;
+  --bg-sky: #EBF4FC;
+  --light-bg: #F8FBFF;
+  --text-dark: #1E293B;
+  --text-muted: #64748B;
+  --orange: #F87121;
+  --border-radius: 16px;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text-dark);
+  overflow-x: hidden;
+  margin: 0;
+}
+
+/* Typography Overrides */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  color: var(--primary-blue);
+}
+
+/* Logo Utility Classes */
+.logo-orange {
+  color: var(--orange);
+}
+.logo-blue {
+  color: var(--primary-blue);
+}
+
+/* Reusable Cyan Button */
+.btn-cyan {
+  background-color: var(--highlight-cyan);
+  color: white;
+  border-radius: 50px;
+  padding: 12px 35px;
+  font-weight: bold;
+  border: none;
+  display: inline-block;
+  text-decoration: none;
+  transition: background-color 0.3s, transform 0.2s;
+}
+.btn-cyan:hover {
+  background-color: #049f99;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Highlighted Text Underline */
+.highlight-text {
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+  font-weight: 800;
+}
+.highlight-text::after {
+  content: '';
+  position: absolute;
+  bottom: 5px;
+  left: -2%;
+  width: 104%;
+  height: 15px;
+  background-color: rgba(5, 193, 187, 0.3);
+  z-index: -1;
+}
